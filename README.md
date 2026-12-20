@@ -61,10 +61,12 @@
 
 | Área | Tecnologias |
 |---|---|
-| **Backend** | Node.js · TypeScript · Fastify · PHP · Java · APIs REST |
-| **Frontend e mobile** | React · React Native · Vite · Tailwind CSS |
-| **Dados e mensageria** | PostgreSQL · MySQL · SQL Server · MongoDB · Redis · RabbitMQ · MQTT |
-| **Infraestrutura e automação** | Docker · Nginx · n8n · Grafana · Prometheus · Swagger/OpenAPI |
+| **Linguagens** | TypeScript · JavaScript · Java · PHP · Java Mobile |
+| **Frontend & Mobile** | React · React Native · Vite · Tailwind CSS |
+| **Bancos de Dados & BaaS** | PostgreSQL · Supabase · MySQL · SQL Server · MongoDB · Redis |
+| **Mensageria & Tempo real** | MQTT · RabbitMQ |
+| **APIs & Geolocalização** | Node.js · Fastify · REST API · Swagger/OpenAPI · Mapbox · GeoApify · Google Maps API |
+| **DevOps & Infraestrutura** | Linux Server · Docker · Nginx · Traefik · Apache · n8n · Grafana · Prometheus |
 
 ---
 
